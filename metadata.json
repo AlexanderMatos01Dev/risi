@@ -1,0 +1,6 @@
+{
+  "name": "Cartas para Mi Novia",
+  "description": "Una hermosa carta interactiva con música, fotos y mensajes que se revelan con mimo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
